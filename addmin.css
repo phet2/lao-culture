@@ -1,0 +1,63 @@
+*{
+    font-family: saysettha ot;
+}
+html{
+    font-size: calc(60% + 0.8vmin);
+}
+hr{
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.navbar-brand{
+    padding-right: 150px;
+}
+.d1{
+    color: #152a3b;
+}
+.dd{
+    margin-top: 20px;
+    font-size: 35px;
+    color: #497195;
+}
+.btn{
+    margin-bottom: 20px;
+}
+body{
+    background-image: url('img2/bgadmin.webp');
+    background-size: cover;
+}
+.nav-item{
+    border-bottom: 2px solid transparent;
+    transition: all .55s ease;
+}
+.nav-item:hover{
+    border-bottom: 2px solid rgb(255, 255, 255); 
+}
+img{
+    text-align: center;
+}
+.card-body{
+    background: #1c1c1c;
+    border: 6px solid;
+    border-image-source: linear-gradient(to right,#ff0055,green,yellow,#45f3ff);
+    border-image-slice:1;}
+.ss{
+    border-radius: 100%;
+}
+div img{
+    border-radius: 8%;
+    padding: 5%;
+    height: 100%;
+    width: 100%;
+    margin: 0 auto;
+}
+div h4{
+    color: #ffffff;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+
+
+

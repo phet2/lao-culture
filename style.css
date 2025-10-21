@@ -1,0 +1,49 @@
+*{
+    font-family: saysettha ot;
+
+}
+html{
+    font-size: calc(60% + 0.8vmin);
+}
+div img{
+    border-radius: 13px;
+    cursor: pointer;
+}
+div img:hover{
+    filter: grayscale(0);
+    transform: scale(1.03);
+}
+hr{
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.dd{
+    margin-top: 20px;
+    font-size: 35px;
+    color: #152a3b;
+}
+.d1{
+    color: #152a3b;
+}
+.btn{
+    margin-bottom: 20px;
+}
+div img{
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+body{
+    background-image: url('img2/bg3.jpg');
+}
+.nav-item{
+    border-bottom: 2px solid transparent;
+    transition: all .55s ease;
+}
+.nav-item:hover{
+    border-bottom: 2px solid rgb(255, 255, 255); 
+
+}
+div .img-1{
+    justify-content: center;
+}
+
